@@ -9,3 +9,5 @@ Los roles que existen en este momento son:
 1. Responsable de un indicador
 1. Responsable de medición de un indicador
 
+![Roles de usuarios](https://github.com/Universidad-de-Sevilla/icasus/blob/master/icasus/public/images/ayuda/roles_usuarios.png)
+
