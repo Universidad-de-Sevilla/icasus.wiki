@@ -6,3 +6,6 @@ En la propia pantalla de inicio y asociado a la unidad a la que pertenezcas exis
 * **Indicadores**: Listado de indicadores asociados a procesos. 
 * **Datos**: Listado de indicadores de tipo dato: estadísticos, de carga de trabajo, etc.
 * **Control**: es el módulo por el que seleccionando el año, podemos obtener un listado de aquellos valores que se encuentran en la base de datos vacíos o nulos. Sólo pueden acceder a él los responsables y responsables delegados de cada unidad.
+
+Las unidades pueden ordenarse de forma jerárquica para reflejar el organigrama de la organización. Se pueden crear unidades y subunidades desde dentro de la aplicación siempre que se tengan los permisos adecuados.
+
