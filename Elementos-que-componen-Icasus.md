@@ -43,6 +43,6 @@ Los objetivos estratégicos podrán concretarse en objetivos operacionales a los
 
 La carta de compromiso recoge la cartera de servicio de una unidad junto con unos compromisos mínimos de excelencia para la prestación de dichos servicios. Estos compromisos irán vinculados a indicadores que darán información sobre su cumplimiento.
 
-### Cuadros de mando
+### Cuadros de mando
 
 Los cuadros de mando permiten combinar de manera muy flexible la información de indicadores y datos; de manera que se puedan sacar conclusiones y tomar decisiones reuniendo la información en una sola pantalla.
