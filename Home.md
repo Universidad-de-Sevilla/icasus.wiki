@@ -8,7 +8,7 @@ El desarrollo de sistemas de indicadores para estructurar la medición en las or
 
 ## ¿Qué es Icasus?
 
-Icasus es una herramienta para la implantación y el seguimiento de un sistema de gestión de excelencia en la administración y los servicios de la Universidad de Sevilla.
+Icasus es una herramienta para la implantación y el seguimiento de un sistema de gestión de excelencia.
 
 Es una herramienta fundamental de consulta para EVALUAR y DECIDIR QUÉ, QUIÉN, CÓMO y CUÁNDO medimos.
 
@@ -18,15 +18,15 @@ Permite también relacionar los indicadores entre si para realizar cálculos,  
 
 Toda la información de procesos, indicadores y cuadros de mando se encuentra centralizada y actualizada constantemente.
 
-Se ha desarrollado en la Universidad de Sevilla por el personal informático de la Dirección de Recursos Humanos  y con la colaboración de la Biblioteca Universitaria que ha hecho de Icasus la columna vertebral de su sistema de gestión de calidad y excelencia.
+Se ha desarrollado en la [Universidad de Sevilla](http://www.us.es) por el personal informático de la Dirección de Recursos Humanos  y con la colaboración de la [Biblioteca Universitaria](http://bib.us.es) que ha hecho de Icasus la columna vertebral de su sistema de gestión de calidad y excelencia.
 
-Es una herramienta que se encuentra en continuo desarrollo para irse adaptando a los cambios que la propia universidad está realizando en su camino hacia una gestión excelente.
+Es una herramienta que se encuentra en continuo desarrollo para irse adaptando a los cambios que se van realizando en el camino hacia una gestión excelente.
 
-Icasus es una herramienta de software libre por lo que puede ser utilizada y modificada por cualquiera que lo desee.
+Icasus es una herramienta de **software libre** por lo que puede ser utilizada y modificada por cualquiera que lo desee.
 
 ## Evolución de la aplicación
 
-Icasus es una herramienta cuya primera versión nace en el año 2008 con la única misión de centralizar las mediciones de los indicadores de calidad de la administración y servicios. De ahí su nombre: Indicadores de Calidad de la Administración y Servicios de la Universidad de Sevilla.
+La primera versión data d año 2008 con la única misión de centralizar las mediciones de los indicadores de calidad de la administración y servicios. De ahí su nombre: Indicadores de Calidad de la Administración y Servicios de la Universidad de Sevilla.
 
 Posteriormente se le añade la capacidad de inventariar procesos, crear cuadros de mandos, cartas de compromiso y diseñar planes estratégicos.
 
