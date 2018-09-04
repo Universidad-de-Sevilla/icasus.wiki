@@ -4,6 +4,8 @@ Ser excelente implica, entre otros aspectos, llevar a cabo mediciones periódica
 
 El desarrollo de sistemas de indicadores para estructurar la medición en las organizaciones es sin duda necesario para asegurar la calidad de la información empleada en dicha toma de decisiones.
 
+![Alegoría indicadores](https://github.com/Universidad-de-Sevilla/icasus/blob/master/icasus/public/images/ayuda/alegoria_indicadores.png)
+
 ## ¿Qué es Icasus?
 
 Icasus es una herramienta para la implantación y el seguimiento de un sistema de gestión de excelencia en la administración y los servicios de la Universidad de Sevilla.
